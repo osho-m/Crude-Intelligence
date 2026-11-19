@@ -15,9 +15,10 @@ iran-war-oil-crisis/
 ├── world_impact.csv                  # Global economic impact scores (12 countries)
 ├── ml_scenario_forecasts.csv         # 3-scenario ML forecasts (W+1 to W+4)
 ├── claude_military_timeline.csv      # Claude AI battlefield deployment timeline
-├── requirements.txt
 └── README.md
 ```
+
+Open the notebook with the repository root as the working directory. The first installation cell lists the packages it uses. To inspect the CSVs alone, start with the [price interval check](docs/price-intervals.md), which needs only pandas.
 
 ---
 
@@ -25,13 +26,13 @@ iran-war-oil-crisis/
 
 ### Notebook (`iran_war_oil_claude_ai.ipynb`)
 - **Oil Price Analysis** — Timeline visualisation of Brent & WTI from $74 to $120/barrel
-- **Volatility Analysis** — Daily returns, descriptive statistics
+- **Volatility Analysis** — Percentage changes between consecutive observations, with gaps of one to four days
 - **LSTM Forecasting** — Deep learning model trained on price sequence data
 - **Monte Carlo Simulation** — 1,000-path simulation across 3 geopolitical scenarios
 - **World Impact Scoring** — 12 countries ranked by oil dependency and market exposure
 - **Claude AI Timeline** — 4-phase breakdown of Claude's battlefield role
 - **RAG Q&A** — Live Claude API integration with knowledge base retrieval
-- **Interactive Dashboard** — Plotly combined visualisation (saved as HTML)
+- **Interactive Dashboard** — Plotly writes `summary_dashboard.html` in the working directory. See [which inputs drive the scenario charts](docs/scenario-charts.md).
 
 ---
 
