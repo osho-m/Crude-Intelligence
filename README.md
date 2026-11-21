@@ -2,7 +2,7 @@
 
 > Deep Learning · RAG · GenAI · NLP · Monte Carlo · LSTM · Geospatial AI
 
-A full-stack data science project analysing how the US-Israel military operation against Iran (Operation Epic Fury, March 2026) triggered one of the most volatile oil price episodes in modern history — and how Anthropic's Claude AI was embedded in Palantir's Maven Smart System to support battlefield targeting decisions.
+The notebook compares Brent and WTI prices around events in the 2026 US–Iran conflict. Start with `oil_price_timeline.csv` to check the dates and prices behind the charts. Events and price moves can coincide without one causing the other.
 
 ---
 
