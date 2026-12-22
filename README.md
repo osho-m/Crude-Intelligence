@@ -1,4 +1,4 @@
-# US-Iran War 2026: Crude Oil Crisis & Claude AI Intelligence
+# Crude oil scenario simulation
 
 > Deep Learning · RAG · GenAI · NLP · Monte Carlo · LSTM · Geospatial AI
 
