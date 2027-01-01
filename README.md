@@ -6,6 +6,8 @@ The notebook compares Brent and WTI prices around events in the 2026 US–Iran c
 
 ---
 
+![Workflow: Inspect the oil-price timeline. Compare simulated price scenarios. Explore forecast differences by scenario](demo-workflow.gif)
+
 ## Project Structure
 
 ```
